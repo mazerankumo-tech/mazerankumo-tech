@@ -1,4 +1,4 @@
-# Hi there, I'm Eyydriyan! 👋
+# Hi there, I'm Adrian B.! 👋
 
 ###  About Me
 Aspiring software developer learning **C++** and **Python**, with an interest in game development, systems programming, and understanding how software works under the hood.
